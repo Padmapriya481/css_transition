@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <link rel="stylesheet" href="hover.css">
+    <style>
+       .hover1{
+        border:2px solid black;
+        width:20vw;
+        height:20vh;
+        background-color: black;
+        transition-property:color;
+        transition-duration:1s;
+        transition-timing-function: linear;
+        transition-delay:1s;
+
+       } 
+    .hover1:hover{
+        background-color:deepskyblue;
+
+    }
+     .dull{
+        opacity: 0.5;
+        margin: 10px;
+        width:100px;
+        height:100px;
+        transition: opacity 0.5s ease-in-out 1s;
+      }
+      .dull:hover{
+        opacity: 1;
+      }
+    </style>
+</head>
+<body>
+    <div class="hover1">Hi How are you?</div>
+    <div>
+        <h1 class="com head1">Heading 1</h1>
+        <h2 class="com head2">Heading 2</h2>
+        <h3 class="com head3">Heading 3</h3>
+        <h4 class="com head4">heading 4</h4>
+        <h5 class="com head5">heading 5</h5>
+        <h6 class="com head6">heading 6</h6>
+         <img src="images.jpg" class="dull">
+    </div>
+</body>
+</html>
